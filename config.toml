@@ -1,0 +1,12 @@
+[plugin]
+enabled = true
+config_version = "1.1.0"
+
+[bridge]
+port = 8799
+token = ""
+
+[dsh]
+port = 3080
+token = ""
+timeout_seconds = 90.0
